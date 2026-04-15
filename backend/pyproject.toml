@@ -1,0 +1,32 @@
+[project]
+name = "fitness-agent-backend"
+version = "0.1.0"
+description = "Fitness AI agent backend — FastAPI + LangGraph + Gemini"
+readme = "../README.md"
+requires-python = ">=3.14"
+dependencies = [
+    # Web
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.34",
+    "sse-starlette>=2.0",
+    # Database
+    "sqlalchemy>=2.0",
+    "aiosqlite>=0.20",
+    # LangGraph + LLM
+    "langgraph>=0.4",
+    "langgraph-checkpoint-sqlite>=2.0",
+    "langchain-google-genai>=2.0",
+    # Config
+    "pydantic-settings>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.28",
+    "ruff>=0.11",
+]
+mysql = [
+    "pymysql>=1.1",
+]
